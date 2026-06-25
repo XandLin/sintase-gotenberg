@@ -1,0 +1,10 @@
+# Blueprint do Render para subir o Gotenberg com 1 clique.
+# No Render: New -> Blueprint -> conecte o repo que contem esta pasta.
+services:
+  - type: web
+    name: sintase-gotenberg
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    plan: free
+    healthCheckPath: /health
+    autoDeploy: true
